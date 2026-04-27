@@ -14,21 +14,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
+      - run: git config --global user.name  leleliu008
+      - run: git config --global user.email leleliu008@gmail.com
+
+      - run: mkdir -p ~/.ssh
+
+      - run: echo "${{ secrets.GITEE_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
+
+      - run: chmod 600 ~/.ssh/id_ed25519
 
       - run: |
-          git config --global user.name  leleliu008
-          git config --global user.email leleliu008@gmail.com
-
-          mkdir -p ~/.ssh
-          printf '%s\n' "${{ secrets.GITEE_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
-          chmod 600 ~/.ssh/id_ed25519
-
           cat > ~/.ssh/config <<-EOF
           Host *
               StrictHostKeyChecking no
           EOF
 
+      - run: |
           while read repo
           do
               case $repo in
