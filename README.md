@@ -1,3 +1,3 @@
 # sync-github-gitee
 
-backup my repositories from <https://github.com/leleliu008> to <https://gitee.com/fpliu>
+backup my repositories : <https://github.com/leleliu008> -> <https://gitee.com/fpliu>
