@@ -50,9 +50,11 @@ circular-progress-button
 cloud-zoom
 cmakew
 coreutils-for-windows
+ctags-manually-build
 CustomFindBugsDetector
 DesignPattern
 easyexplore
+elftool
 FileTypeChecker-java
 fish-powerline
 git-test
@@ -73,6 +75,7 @@ liblanginfo
 libwordexp
 libyuv
 lottie-android
+mach-otool
 maven-repo
 NBSPRC-spider-nodejs
 ndk-pkg
@@ -91,6 +94,7 @@ ohmpx
 Order_NodeJS
 os
 packages-main
+patches
 perl-distribution
 ppkg
 ppkg-formula-repository-official-core
@@ -139,6 +143,7 @@ uppm-package-repository-freebsd-14.0-amd64
 uppm-package-repository-freebsd-14.1-amd64
 uppm-package-repository-freebsd-14.2-amd64
 uppm-package-repository-freebsd-14.3-amd64
+uppm-package-repository-freebsd-14.4-amd64
 uppm-package-repository-linux-aarch64
 uppm-package-repository-linux-armv7l
 uppm-package-repository-linux-loongarch64
