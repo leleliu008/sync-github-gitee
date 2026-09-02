@@ -145,9 +145,7 @@ uppm-package-repository-linux-loongarch64
 uppm-package-repository-linux-ppc64le
 uppm-package-repository-linux-riscv64
 uppm-package-repository-linux-s390x
-uppm-package-repository-linux-s390x-glibc
 uppm-package-repository-linux-x86_64
-uppm-package-repository-linux-x86_64-glibc
 uppm-package-repository-macos-10.15-x86_64
 uppm-package-repository-macos-11.0-arm64
 uppm-package-repository-macos-11.0-x86_64
