@@ -10,7 +10,8 @@ on:
     - cron: '0 3 * * *'
 
 jobs:
-  test:
+
+  sync:
 
     runs-on: ubuntu-latest
 
