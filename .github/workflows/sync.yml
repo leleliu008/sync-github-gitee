@@ -3,9 +3,12 @@ name: github.com/leleliu008 -> gitee.com/fpliu
 on:
   push:
     branches: [ master ]
+
   pull_request:
     branches: [ master ]
+
   workflow_dispatch:
+
   schedule:
     - cron: '0 3 * * *'
 
@@ -34,6 +37,17 @@ jobs:
           EOF
 
       - run: |
+          set -e
+
+          COLOR_GREEN='\033[0;32m'
+          COLOR_PURPLE='\033[0;35m'
+          COLOR_OFF='\033[0m'
+
+          run() {
+              printf '%b\n' "${COLOR_PURPLE}==>${COLOR_OFF} ${COLOR_GREEN}$*${COLOR_OFF}" >&2
+              "$@"
+          }
+
           while read repo
           do
               case $repo in
@@ -41,7 +55,7 @@ jobs:
                   continue
                   ;;
                 *)
-                  git clone --bare https://github.com/leleliu008/$repo.git
-                  git -C $repo.git push --mirror git@gitee.com:fpliu/$repo.git
+                  run git clone --bare "https://github.com/leleliu008/$repo.git"
+                  run git -C "$repo.git" push --mirror "git@gitee.com:fpliu/$repo.git"
               esac
           done < github-leleliu008-repos.txt
